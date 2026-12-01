@@ -2,6 +2,7 @@
 // Propósito: operações de Produto pela API (rota /produtos).
 
 using SenacStore.Application.DTOs;
+using SenacStore.Application.Interfaces;
 using SenacStore.Domain.Entities;
 
 namespace SenacStore.Infrastructure.Services
