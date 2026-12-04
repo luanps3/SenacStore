@@ -11,7 +11,11 @@ namespace SenacStore.Infrastructure.IoC
     public static class IoC
     {
         // Cliente HTTP compartilhado por todos os serviços (criado em Configure)
-        private static ApiClient _api = null!;
+        private static ApiClient? _api;
+
+        private static ApiClient Api =>
+            _api ?? throw new InvalidOperationException(
+                "O IoC ainda não foi configurado. Chame IoC.Configure antes de criar os serviços.");
 
         // Método público chamado na inicialização da aplicação com os dados do appsettings.json
         public static void Configure(string baseUrl, int timeoutSegundos)
@@ -25,27 +29,27 @@ namespace SenacStore.Infrastructure.IoC
 
         public static IAuthService AuthService()
         {
-            return new AuthService(_api);
+            return new AuthService(Api);
         }
 
         public static IUsuarioService UsuarioService()
         {
-            return new UsuarioService(_api);
+            return new UsuarioService(Api);
         }
 
         public static ITipoUsuarioService TipoUsuarioService()
         {
-            return new TipoUsuarioService(_api);
+            return new TipoUsuarioService(Api);
         }
 
         public static IProdutoService ProdutoService()
         {
-            return new ProdutoService(_api);
+            return new ProdutoService(Api);
         }
 
         public static ICategoriaService CategoriaService()
         {
-            return new CategoriaService(_api);
+            return new CategoriaService(Api);
         }
     }
 }

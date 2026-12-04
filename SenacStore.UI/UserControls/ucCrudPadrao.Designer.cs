@@ -28,11 +28,11 @@
         /// </summary>
         private void InitializeComponent()
         {
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges1 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges2 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges3 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges4 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges5 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
@@ -42,12 +42,12 @@
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges9 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges10 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             lblTitulo = new Label();
-            guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
             dgvDados = new Guna.UI2.WinForms.Guna2DataGridView();
             btnNovo = new Guna.UI2.WinForms.Guna2Button();
             btnEditar = new Guna.UI2.WinForms.Guna2Button();
             btnExcluir = new Guna.UI2.WinForms.Guna2Button();
             btnAtualizar = new Guna.UI2.WinForms.Guna2Button();
+            txtSearch = new Guna.UI2.WinForms.Guna2TextBox();
             mdMessage = new Guna.UI2.WinForms.Guna2MessageDialog();
             ((System.ComponentModel.ISupportInitialize)dgvDados).BeginInit();
             SuspendLayout();
@@ -57,31 +57,11 @@
             lblTitulo.AutoSize = true;
             lblTitulo.Font = new Font("Century Gothic", 14.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             lblTitulo.ForeColor = Color.FromArgb(0, 85, 148);
-            lblTitulo.Location = new Point(210, 12);
+            lblTitulo.Location = new Point(249, 8);
             lblTitulo.Name = "lblTitulo";
-            lblTitulo.Size = new Size(151, 23);
-            lblTitulo.TabIndex = 1;
-            lblTitulo.Text = "Titulo dinâmico";
-            // 
-            // guna2TextBox1
-            // 
-            guna2TextBox1.BorderRadius = 10;
-            guna2TextBox1.CustomizableEdges = customizableEdges1;
-            guna2TextBox1.DefaultText = "";
-            guna2TextBox1.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
-            guna2TextBox1.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
-            guna2TextBox1.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
-            guna2TextBox1.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
-            guna2TextBox1.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
-            guna2TextBox1.Font = new Font("Segoe UI", 9F);
-            guna2TextBox1.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            guna2TextBox1.Location = new Point(19, 38);
-            guna2TextBox1.Name = "guna2TextBox1";
-            guna2TextBox1.PlaceholderText = "Pesquisar";
-            guna2TextBox1.SelectedText = "";
-            guna2TextBox1.ShadowDecoration.CustomizableEdges = customizableEdges2;
-            guna2TextBox1.Size = new Size(559, 36);
-            guna2TextBox1.TabIndex = 2;
+            lblTitulo.Size = new Size(69, 23);
+            lblTitulo.TabIndex = 0;
+            lblTitulo.Text = "label1";
             // 
             // dgvDados
             // 
@@ -106,84 +86,129 @@
             dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
             dgvDados.DefaultCellStyle = dataGridViewCellStyle3;
             dgvDados.GridColor = Color.FromArgb(231, 229, 255);
-            dgvDados.Location = new Point(129, 91);
+            dgvDados.Location = new Point(88, 84);
             dgvDados.Name = "dgvDados";
             dgvDados.RowHeadersVisible = false;
-            dgvDados.Size = new Size(449, 256);
-            dgvDados.TabIndex = 3;
+            dgvDados.Size = new Size(493, 276);
+            dgvDados.TabIndex = 1;
             dgvDados.ThemeStyle.AlternatingRowsStyle.BackColor = Color.White;
+            dgvDados.ThemeStyle.AlternatingRowsStyle.Font = null;
+            dgvDados.ThemeStyle.AlternatingRowsStyle.ForeColor = Color.Empty;
+            dgvDados.ThemeStyle.AlternatingRowsStyle.SelectionBackColor = Color.Empty;
+            dgvDados.ThemeStyle.AlternatingRowsStyle.SelectionForeColor = Color.Empty;
+            dgvDados.ThemeStyle.BackColor = Color.White;
+            dgvDados.ThemeStyle.GridColor = Color.FromArgb(231, 229, 255);
+            dgvDados.ThemeStyle.HeaderStyle.BackColor = Color.FromArgb(100, 88, 255);
+            dgvDados.ThemeStyle.HeaderStyle.BorderStyle = DataGridViewHeaderBorderStyle.None;
             dgvDados.ThemeStyle.HeaderStyle.Font = new Font("Segoe UI", 9F);
+            dgvDados.ThemeStyle.HeaderStyle.ForeColor = Color.White;
+            dgvDados.ThemeStyle.HeaderStyle.HeaightSizeMode = DataGridViewColumnHeadersHeightSizeMode.EnableResizing;
             dgvDados.ThemeStyle.HeaderStyle.Height = 4;
+            dgvDados.ThemeStyle.ReadOnly = false;
+            dgvDados.ThemeStyle.RowsStyle.BackColor = Color.White;
+            dgvDados.ThemeStyle.RowsStyle.BorderStyle = DataGridViewCellBorderStyle.SingleHorizontal;
             dgvDados.ThemeStyle.RowsStyle.Font = new Font("Segoe UI", 9F);
+            dgvDados.ThemeStyle.RowsStyle.ForeColor = Color.FromArgb(71, 69, 94);
             dgvDados.ThemeStyle.RowsStyle.Height = 25;
+            dgvDados.ThemeStyle.RowsStyle.SelectionBackColor = Color.FromArgb(231, 229, 255);
+            dgvDados.ThemeStyle.RowsStyle.SelectionForeColor = Color.FromArgb(71, 69, 94);
             // 
             // btnNovo
             // 
-            btnNovo.CustomizableEdges = customizableEdges3;
+            btnNovo.BorderRadius = 10;
+            btnNovo.CustomizableEdges = customizableEdges1;
             btnNovo.DisabledState.BorderColor = Color.DarkGray;
             btnNovo.DisabledState.CustomBorderColor = Color.DarkGray;
             btnNovo.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnNovo.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             btnNovo.FillColor = Color.DarkGreen;
-            btnNovo.Font = new Font("Segoe UI", 9F);
+            btnNovo.Font = new Font("Century Gothic", 9F);
             btnNovo.ForeColor = Color.White;
-            btnNovo.Location = new Point(19, 91);
+            btnNovo.Location = new Point(7, 90);
             btnNovo.Name = "btnNovo";
-            btnNovo.ShadowDecoration.CustomizableEdges = customizableEdges4;
-            btnNovo.Size = new Size(104, 45);
-            btnNovo.TabIndex = 4;
+            btnNovo.ShadowDecoration.CustomizableEdges = customizableEdges2;
+            btnNovo.Size = new Size(75, 45);
+            btnNovo.TabIndex = 2;
             btnNovo.Text = "Create";
+            btnNovo.Click += btnNovo_Click_1;
             // 
             // btnEditar
             // 
-            btnEditar.CustomizableEdges = customizableEdges5;
+            btnEditar.BorderRadius = 10;
+            btnEditar.CustomizableEdges = customizableEdges3;
             btnEditar.DisabledState.BorderColor = Color.DarkGray;
             btnEditar.DisabledState.CustomBorderColor = Color.DarkGray;
             btnEditar.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnEditar.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             btnEditar.FillColor = Color.Goldenrod;
-            btnEditar.Font = new Font("Segoe UI", 9F);
+            btnEditar.Font = new Font("Century Gothic", 9F);
             btnEditar.ForeColor = Color.White;
-            btnEditar.Location = new Point(19, 160);
+            btnEditar.Location = new Point(7, 161);
             btnEditar.Name = "btnEditar";
-            btnEditar.ShadowDecoration.CustomizableEdges = customizableEdges6;
-            btnEditar.Size = new Size(104, 45);
-            btnEditar.TabIndex = 4;
+            btnEditar.ShadowDecoration.CustomizableEdges = customizableEdges4;
+            btnEditar.Size = new Size(75, 45);
+            btnEditar.TabIndex = 2;
             btnEditar.Text = "Edit";
+            btnEditar.Click += btnEditar_Click_1;
             // 
             // btnExcluir
             // 
-            btnExcluir.CustomizableEdges = customizableEdges7;
+            btnExcluir.BorderRadius = 10;
+            btnExcluir.CustomizableEdges = customizableEdges5;
             btnExcluir.DisabledState.BorderColor = Color.DarkGray;
             btnExcluir.DisabledState.CustomBorderColor = Color.DarkGray;
             btnExcluir.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnExcluir.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             btnExcluir.FillColor = Color.DarkRed;
-            btnExcluir.Font = new Font("Segoe UI", 9F);
+            btnExcluir.Font = new Font("Century Gothic", 9F);
             btnExcluir.ForeColor = Color.White;
-            btnExcluir.Location = new Point(19, 230);
+            btnExcluir.Location = new Point(7, 237);
             btnExcluir.Name = "btnExcluir";
-            btnExcluir.ShadowDecoration.CustomizableEdges = customizableEdges8;
-            btnExcluir.Size = new Size(104, 45);
-            btnExcluir.TabIndex = 4;
+            btnExcluir.ShadowDecoration.CustomizableEdges = customizableEdges6;
+            btnExcluir.Size = new Size(75, 45);
+            btnExcluir.TabIndex = 2;
             btnExcluir.Text = "Delete";
+            btnExcluir.Click += btnExcluir_Click_1;
             // 
             // btnAtualizar
             // 
-            btnAtualizar.CustomizableEdges = customizableEdges9;
+            btnAtualizar.BorderRadius = 10;
+            btnAtualizar.CustomizableEdges = customizableEdges7;
             btnAtualizar.DisabledState.BorderColor = Color.DarkGray;
             btnAtualizar.DisabledState.CustomBorderColor = Color.DarkGray;
             btnAtualizar.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             btnAtualizar.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             btnAtualizar.FillColor = Color.DodgerBlue;
-            btnAtualizar.Font = new Font("Segoe UI", 9F);
+            btnAtualizar.Font = new Font("Century Gothic", 9F);
             btnAtualizar.ForeColor = Color.White;
-            btnAtualizar.Location = new Point(19, 302);
+            btnAtualizar.Location = new Point(7, 310);
             btnAtualizar.Name = "btnAtualizar";
-            btnAtualizar.ShadowDecoration.CustomizableEdges = customizableEdges10;
-            btnAtualizar.Size = new Size(104, 45);
-            btnAtualizar.TabIndex = 4;
-            btnAtualizar.Text = "Refresh";
+            btnAtualizar.ShadowDecoration.CustomizableEdges = customizableEdges8;
+            btnAtualizar.Size = new Size(75, 45);
+            btnAtualizar.TabIndex = 2;
+            btnAtualizar.Text = "Update";
+            btnAtualizar.Click += btnAtualizar_Click_1;
+            // 
+            // txtSearch
+            // 
+            txtSearch.BorderRadius = 10;
+            txtSearch.CustomizableEdges = customizableEdges9;
+            txtSearch.DefaultText = "";
+            txtSearch.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
+            txtSearch.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
+            txtSearch.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
+            txtSearch.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
+            txtSearch.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
+            txtSearch.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            txtSearch.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
+            txtSearch.Location = new Point(7, 37);
+            txtSearch.Name = "txtSearch";
+            txtSearch.PlaceholderText = "Pesquisar";
+            txtSearch.SelectedText = "";
+            txtSearch.ShadowDecoration.CustomizableEdges = customizableEdges10;
+            txtSearch.Size = new Size(574, 41);
+            txtSearch.TabIndex = 3;
+            txtSearch.TextChanged += txtSearch_TextChanged;
             // 
             // mdMessage
             // 
@@ -198,15 +223,15 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            Controls.Add(txtSearch);
             Controls.Add(btnAtualizar);
             Controls.Add(btnExcluir);
             Controls.Add(btnEditar);
             Controls.Add(btnNovo);
             Controls.Add(dgvDados);
-            Controls.Add(guna2TextBox1);
             Controls.Add(lblTitulo);
             Name = "ucCrudPadrao";
-            Size = new Size(595, 368);
+            Size = new Size(584, 372);
             ((System.ComponentModel.ISupportInitialize)dgvDados).EndInit();
             ResumeLayout(false);
             PerformLayout();
@@ -215,12 +240,12 @@
         #endregion
 
         private Label lblTitulo;
-        private Guna.UI2.WinForms.Guna2TextBox guna2TextBox1;
         private Guna.UI2.WinForms.Guna2DataGridView dgvDados;
         private Guna.UI2.WinForms.Guna2Button btnNovo;
         private Guna.UI2.WinForms.Guna2Button btnEditar;
         private Guna.UI2.WinForms.Guna2Button btnExcluir;
         private Guna.UI2.WinForms.Guna2Button btnAtualizar;
+        private Guna.UI2.WinForms.Guna2TextBox txtSearch;
         private Guna.UI2.WinForms.Guna2MessageDialog mdMessage;
     }
 }

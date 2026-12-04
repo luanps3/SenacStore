@@ -1,4 +1,7 @@
-﻿using SenacStore.Application.DTOs;
+﻿// Arquivo: SenacStore.Infrastructure\Services\UsuarioService.cs
+// Propósito: operações de Usuario pela API (rota /usuarios).
+
+using SenacStore.Application.DTOs;
 using SenacStore.Application.Interfaces;
 using SenacStore.Domain.Entities;
 
@@ -11,7 +14,7 @@ namespace SenacStore.Infrastructure.Services
 
         public UsuarioService(ApiClient api)
         {
-            _api = api;
+            _api = api ?? throw new ArgumentNullException(nameof(api));
         }
 
         public async Task<List<Usuario>> ObterTodosAsync()
@@ -22,6 +25,7 @@ namespace SenacStore.Infrastructure.Services
 
         public async Task<List<Usuario>> BuscarPorNomeAsync(string termo)
         {
+            // EscapeDataString protege acentos, espaços e símbolos na URL
             var dtos = await _api.GetAsync<List<UsuarioDto>>($"{Rota}?nome={Uri.EscapeDataString(termo)}");
             return ParaLista(dtos);
         }
@@ -31,7 +35,6 @@ namespace SenacStore.Infrastructure.Services
             var dto = await _api.GetOuNuloAsync<UsuarioDto>($"{Rota}/{id}");
             return dto == null ? null : ParaEntidade(dto);
         }
-
 
         public async Task<Usuario> CriarAsync(Usuario usuario)
         {
@@ -49,12 +52,13 @@ namespace SenacStore.Infrastructure.Services
             await _api.DeleteAsync($"{Rota}/{id}");
         }
 
-
+        // Conversões entre o JSON da API (DTO) e a entidade usada pelas telas
         private static List<Usuario> ParaLista(List<UsuarioDto>? dtos)
         {
             return dtos?.Select(ParaEntidade).ToList() ?? new List<Usuario>();
         }
 
+        // internal: o AuthService também converte o usuário devolvido pelo login
         internal static Usuario ParaEntidade(UsuarioDto dto)
         {
             return new Usuario
@@ -62,7 +66,7 @@ namespace SenacStore.Infrastructure.Services
                 Id = dto.Id,
                 Nome = dto.Nome,
                 Email = dto.Email,
-                TipoUsuarioId = dto.TipoUsuarioId,
+                TipoUsuarioId = dto.TipoUsuarioId
             };
         }
 
@@ -72,10 +76,10 @@ namespace SenacStore.Infrastructure.Services
             {
                 Nome = usuario.Nome,
                 Email = usuario.Email,
-                Senha = usuario.Senha,
+                // Senha vazia vira null e não é enviada: a API mantém a senha atual
+                Senha = string.IsNullOrEmpty(usuario.Senha) ? null : usuario.Senha,
                 TipoUsuarioId = usuario.TipoUsuarioId
             };
         }
-
     }
 }

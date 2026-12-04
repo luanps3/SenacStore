@@ -40,49 +40,54 @@
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges10 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges11 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges12 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            btnSalvar = new Guna.UI2.WinForms.Guna2Button();
-            cboTipoUsuario = new Guna.UI2.WinForms.Guna2ComboBox();
-            txtSenha = new Guna.UI2.WinForms.Guna2TextBox();
-            txtEmail = new Guna.UI2.WinForms.Guna2TextBox();
             txtNome = new Guna.UI2.WinForms.Guna2TextBox();
-            btnCamcelar = new Guna.UI2.WinForms.Guna2Button();
+            txtEmail = new Guna.UI2.WinForms.Guna2TextBox();
+            txtSenha = new Guna.UI2.WinForms.Guna2TextBox();
+            cboTipoUsuario = new Guna.UI2.WinForms.Guna2ComboBox();
+            guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
+            guna2Button2 = new Guna.UI2.WinForms.Guna2Button();
+            mdMessage = new Guna.UI2.WinForms.Guna2MessageDialog();
             SuspendLayout();
             // 
-            // btnSalvar
+            // txtNome
             // 
-            btnSalvar.BorderRadius = 10;
-            btnSalvar.CustomizableEdges = customizableEdges1;
-            btnSalvar.DisabledState.BorderColor = Color.DarkGray;
-            btnSalvar.DisabledState.CustomBorderColor = Color.DarkGray;
-            btnSalvar.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            btnSalvar.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnSalvar.FillColor = Color.DarkGreen;
-            btnSalvar.Font = new Font("Segoe UI", 9F);
-            btnSalvar.ForeColor = Color.White;
-            btnSalvar.Location = new Point(197, 249);
-            btnSalvar.Name = "btnSalvar";
-            btnSalvar.ShadowDecoration.CustomizableEdges = customizableEdges2;
-            btnSalvar.Size = new Size(107, 45);
-            btnSalvar.TabIndex = 7;
-            btnSalvar.Text = "Salvar";
+            txtNome.BorderRadius = 10;
+            txtNome.CustomizableEdges = customizableEdges1;
+            txtNome.DefaultText = "";
+            txtNome.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
+            txtNome.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
+            txtNome.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
+            txtNome.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
+            txtNome.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
+            txtNome.Font = new Font("Century Gothic", 8.25F);
+            txtNome.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
+            txtNome.Location = new Point(203, 21);
+            txtNome.Name = "txtNome";
+            txtNome.PlaceholderText = "Nome";
+            txtNome.SelectedText = "";
+            txtNome.ShadowDecoration.CustomizableEdges = customizableEdges2;
+            txtNome.Size = new Size(200, 38);
+            txtNome.TabIndex = 0;
             // 
-            // cboTipoUsuario
+            // txtEmail
             // 
-            cboTipoUsuario.BackColor = Color.Transparent;
-            cboTipoUsuario.BorderRadius = 10;
-            cboTipoUsuario.CustomizableEdges = customizableEdges3;
-            cboTipoUsuario.DrawMode = DrawMode.OwnerDrawFixed;
-            cboTipoUsuario.DropDownStyle = ComboBoxStyle.DropDownList;
-            cboTipoUsuario.FocusedColor = Color.FromArgb(94, 148, 255);
-            cboTipoUsuario.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
-            cboTipoUsuario.Font = new Font("Segoe UI", 10F);
-            cboTipoUsuario.ForeColor = Color.FromArgb(68, 88, 112);
-            cboTipoUsuario.ItemHeight = 30;
-            cboTipoUsuario.Location = new Point(197, 200);
-            cboTipoUsuario.Name = "cboTipoUsuario";
-            cboTipoUsuario.ShadowDecoration.CustomizableEdges = customizableEdges4;
-            cboTipoUsuario.Size = new Size(200, 36);
-            cboTipoUsuario.TabIndex = 6;
+            txtEmail.BorderRadius = 10;
+            txtEmail.CustomizableEdges = customizableEdges3;
+            txtEmail.DefaultText = "";
+            txtEmail.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
+            txtEmail.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
+            txtEmail.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
+            txtEmail.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
+            txtEmail.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
+            txtEmail.Font = new Font("Century Gothic", 8.25F);
+            txtEmail.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
+            txtEmail.Location = new Point(203, 65);
+            txtEmail.Name = "txtEmail";
+            txtEmail.PlaceholderText = "Email";
+            txtEmail.SelectedText = "";
+            txtEmail.ShadowDecoration.CustomizableEdges = customizableEdges4;
+            txtEmail.Size = new Size(200, 38);
+            txtEmail.TabIndex = 0;
             // 
             // txtSenha
             // 
@@ -94,97 +99,105 @@
             txtSenha.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
             txtSenha.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
             txtSenha.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtSenha.Font = new Font("Segoe UI", 9F);
+            txtSenha.Font = new Font("Century Gothic", 8.25F);
             txtSenha.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtSenha.Location = new Point(197, 158);
+            txtSenha.Location = new Point(203, 111);
             txtSenha.Name = "txtSenha";
             txtSenha.PlaceholderText = "Senha";
             txtSenha.SelectedText = "";
             txtSenha.ShadowDecoration.CustomizableEdges = customizableEdges6;
-            txtSenha.Size = new Size(200, 36);
-            txtSenha.TabIndex = 3;
+            txtSenha.Size = new Size(200, 38);
+            txtSenha.TabIndex = 0;
+            txtSenha.UseSystemPasswordChar = true;
             // 
-            // txtEmail
+            // cboTipoUsuario
             // 
-            txtEmail.BorderRadius = 10;
-            txtEmail.CustomizableEdges = customizableEdges7;
-            txtEmail.DefaultText = "";
-            txtEmail.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
-            txtEmail.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
-            txtEmail.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
-            txtEmail.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
-            txtEmail.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtEmail.Font = new Font("Segoe UI", 9F);
-            txtEmail.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtEmail.Location = new Point(197, 116);
-            txtEmail.Name = "txtEmail";
-            txtEmail.PlaceholderText = "Email";
-            txtEmail.SelectedText = "";
-            txtEmail.ShadowDecoration.CustomizableEdges = customizableEdges8;
-            txtEmail.Size = new Size(200, 36);
-            txtEmail.TabIndex = 4;
+            cboTipoUsuario.BackColor = Color.Transparent;
+            cboTipoUsuario.BorderRadius = 10;
+            cboTipoUsuario.CustomizableEdges = customizableEdges7;
+            cboTipoUsuario.DrawMode = DrawMode.OwnerDrawFixed;
+            cboTipoUsuario.DropDownStyle = ComboBoxStyle.DropDownList;
+            cboTipoUsuario.FocusedColor = Color.FromArgb(94, 148, 255);
+            cboTipoUsuario.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
+            cboTipoUsuario.Font = new Font("Century Gothic", 8.25F);
+            cboTipoUsuario.ForeColor = Color.FromArgb(68, 88, 112);
+            cboTipoUsuario.ItemHeight = 30;
+            cboTipoUsuario.Location = new Point(203, 155);
+            cboTipoUsuario.Name = "cboTipoUsuario";
+            cboTipoUsuario.ShadowDecoration.CustomizableEdges = customizableEdges8;
+            cboTipoUsuario.Size = new Size(200, 36);
+            cboTipoUsuario.TabIndex = 1;
             // 
-            // txtNome
+            // guna2Button1
             // 
-            txtNome.BorderRadius = 10;
-            txtNome.CustomizableEdges = customizableEdges9;
-            txtNome.DefaultText = "";
-            txtNome.DisabledState.BorderColor = Color.FromArgb(208, 208, 208);
-            txtNome.DisabledState.FillColor = Color.FromArgb(226, 226, 226);
-            txtNome.DisabledState.ForeColor = Color.FromArgb(138, 138, 138);
-            txtNome.DisabledState.PlaceholderForeColor = Color.FromArgb(138, 138, 138);
-            txtNome.FocusedState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtNome.Font = new Font("Segoe UI", 9F);
-            txtNome.HoverState.BorderColor = Color.FromArgb(94, 148, 255);
-            txtNome.Location = new Point(197, 74);
-            txtNome.Name = "txtNome";
-            txtNome.PlaceholderText = "Nome";
-            txtNome.ScrollBars = ScrollBars.Both;
-            txtNome.SelectedText = "";
-            txtNome.ShadowDecoration.CustomizableEdges = customizableEdges10;
-            txtNome.Size = new Size(200, 36);
-            txtNome.TabIndex = 5;
+            guna2Button1.BorderRadius = 10;
+            guna2Button1.CustomizableEdges = customizableEdges9;
+            guna2Button1.DisabledState.BorderColor = Color.DarkGray;
+            guna2Button1.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2Button1.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2Button1.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2Button1.FillColor = Color.DarkGreen;
+            guna2Button1.Font = new Font("Century Gothic", 8.25F);
+            guna2Button1.ForeColor = Color.White;
+            guna2Button1.Location = new Point(203, 197);
+            guna2Button1.Name = "guna2Button1";
+            guna2Button1.ShadowDecoration.CustomizableEdges = customizableEdges10;
+            guna2Button1.Size = new Size(108, 45);
+            guna2Button1.TabIndex = 2;
+            guna2Button1.Text = "Salvar";
+            guna2Button1.Click += guna2Button1_Click;
             // 
-            // btnCamcelar
+            // guna2Button2
             // 
-            btnCamcelar.BorderRadius = 10;
-            btnCamcelar.CustomizableEdges = customizableEdges11;
-            btnCamcelar.DisabledState.BorderColor = Color.DarkGray;
-            btnCamcelar.DisabledState.CustomBorderColor = Color.DarkGray;
-            btnCamcelar.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            btnCamcelar.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            btnCamcelar.FillColor = Color.DarkRed;
-            btnCamcelar.Font = new Font("Segoe UI", 9F);
-            btnCamcelar.ForeColor = Color.White;
-            btnCamcelar.Location = new Point(310, 249);
-            btnCamcelar.Name = "btnCamcelar";
-            btnCamcelar.ShadowDecoration.CustomizableEdges = customizableEdges12;
-            btnCamcelar.Size = new Size(87, 45);
-            btnCamcelar.TabIndex = 7;
-            btnCamcelar.Text = "Cancelar";
+            guna2Button2.BorderRadius = 10;
+            guna2Button2.CustomizableEdges = customizableEdges11;
+            guna2Button2.DisabledState.BorderColor = Color.DarkGray;
+            guna2Button2.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2Button2.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2Button2.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2Button2.FillColor = Color.DarkRed;
+            guna2Button2.Font = new Font("Century Gothic", 8.25F);
+            guna2Button2.ForeColor = Color.White;
+            guna2Button2.Location = new Point(317, 197);
+            guna2Button2.Name = "guna2Button2";
+            guna2Button2.ShadowDecoration.CustomizableEdges = customizableEdges12;
+            guna2Button2.Size = new Size(86, 45);
+            guna2Button2.TabIndex = 2;
+            guna2Button2.Text = "Cancelar";
+            guna2Button2.Click += guna2Button2_Click;
+            // 
+            // mdMessage
+            // 
+            mdMessage.Buttons = Guna.UI2.WinForms.MessageDialogButtons.OK;
+            mdMessage.Caption = null;
+            mdMessage.Icon = Guna.UI2.WinForms.MessageDialogIcon.None;
+            mdMessage.Parent = null;
+            mdMessage.Style = Guna.UI2.WinForms.MessageDialogStyle.Default;
+            mdMessage.Text = null;
             // 
             // ucUsuarios
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            Controls.Add(btnCamcelar);
-            Controls.Add(btnSalvar);
+            Controls.Add(guna2Button2);
+            Controls.Add(guna2Button1);
             Controls.Add(cboTipoUsuario);
             Controls.Add(txtSenha);
             Controls.Add(txtEmail);
             Controls.Add(txtNome);
             Name = "ucUsuarios";
-            Size = new Size(595, 368);
+            Size = new Size(613, 321);
             ResumeLayout(false);
         }
 
         #endregion
 
-        private Guna.UI2.WinForms.Guna2Button btnSalvar;
-        private Guna.UI2.WinForms.Guna2ComboBox cboTipoUsuario;
-        private Guna.UI2.WinForms.Guna2TextBox txtSenha;
-        private Guna.UI2.WinForms.Guna2TextBox txtEmail;
         private Guna.UI2.WinForms.Guna2TextBox txtNome;
-        private Guna.UI2.WinForms.Guna2Button btnCamcelar;
+        private Guna.UI2.WinForms.Guna2TextBox txtEmail;
+        private Guna.UI2.WinForms.Guna2TextBox txtSenha;
+        private Guna.UI2.WinForms.Guna2ComboBox cboTipoUsuario;
+        private Guna.UI2.WinForms.Guna2Button guna2Button1;
+        private Guna.UI2.WinForms.Guna2Button guna2Button2;
+        private Guna.UI2.WinForms.Guna2MessageDialog mdMessage;
     }
 }
