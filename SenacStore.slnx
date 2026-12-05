@@ -1,5 +1,5 @@
 <Solution>
-  <Project Path="../luanps2/SenacStore2/SenacStore.API/SenacStore.API.esproj">
+  <Project Path="SenacStore.API/SenacStore.API.esproj">
     <Build />
     <Deploy />
   </Project>
